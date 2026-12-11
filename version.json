@@ -1,11 +1,11 @@
 {
-  "versionCode": 200,
-  "versionName": "2.0.0",
-  "tagName": "v2.0.0",
-  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.0/StudyAssistant-v2.0.0-release.apk",
-  "sha256": "73db8235af39fe771e08bec9b31796bf8aeaa0e7ec47d09ab4d1a3e28bc686ea",
-  "releaseNotesVi": "Cập nhật Study Assistant: Bổ sung tính năng Global Live Update tự động kiểm tra, tải APK xác thực SHA-256 và cài đè giữ nguyên API key & Lịch sử.",
-  "releaseNotesEn": "Added Global Live Update with automatic update checks, SHA-256 verified APK download, and seamless in-place upgrade preserving API keys & history.",
+  "versionCode": 201,
+  "versionName": "2.0.1",
+  "tagName": "v2.0.1",
+  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.1/StudyAssistant-v2.0.1-release.apk",
+  "sha256": "5c3e42ab7c19825ef586e49a1352789260dd5d59acb6a57aa7762e6dd1cb186e",
+  "releaseNotesVi": "Cập nhật Study Assistant: Sửa thông báo 1F 4s hiển thị rõ trên Honor/OEM, cảnh báo lỗi khi không đọc được màn hình, nâng max tokens lên 2048 tránh cụt JSON, lọc chỉ hiển thị Vision models khi Fetch Models, và bỏ qua câu hỏi bị cắt nửa thiếu A/B/C/D.",
+  "releaseNotesEn": "Fixed 1F 4s notification visibility on Honor/OEM devices, added analysis error notifications, raised max output tokens to 2048 to avoid truncated JSON, filtered Fetch Models to Vision/multimodal models only, and prevented answering half-cut questions missing A/B/C/D choices.",
   "mandatory": false,
-  "publishedAt": "2026-12-11T10:41:20Z"
+  "publishedAt": "2026-12-11T12:16:30Z"
 }
