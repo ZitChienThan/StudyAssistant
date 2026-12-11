@@ -1,11 +1,11 @@
 {
-  "versionCode": 201,
-  "versionName": "2.0.1",
-  "tagName": "v2.0.1",
-  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.1/StudyAssistant-v2.0.1-release.apk",
-  "sha256": "5c3e42ab7c19825ef586e49a1352789260dd5d59acb6a57aa7762e6dd1cb186e",
-  "releaseNotesVi": "Cập nhật Study Assistant: Sửa thông báo 1F 4s hiển thị rõ trên Honor/OEM, cảnh báo lỗi khi không đọc được màn hình, nâng max tokens lên 2048 tránh cụt JSON, lọc chỉ hiển thị Vision models khi Fetch Models, và bỏ qua câu hỏi bị cắt nửa thiếu A/B/C/D.",
-  "releaseNotesEn": "Fixed 1F 4s notification visibility on Honor/OEM devices, added analysis error notifications, raised max output tokens to 2048 to avoid truncated JSON, filtered Fetch Models to Vision/multimodal models only, and prevented answering half-cut questions missing A/B/C/D choices.",
+  "versionCode": 202,
+  "versionName": "2.0.2",
+  "tagName": "v2.0.2",
+  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.2/StudyAssistant-v2.0.2-release.apk",
+  "sha256": "e855471e762cfa9828ee197a1730b8c4366b3a294019279e305540426870670e",
+  "releaseNotesVi": "Cập nhật Study Assistant: Sửa lỗi chặn tải OTA từ release-assets.githubusercontent.com, thêm hướng dẫn 3 bước mở khóa \"Cài đặt bị hạn chế\" Android 13–15, nâng cấp 1F 4s Smart Hybrid tự fallback MediaProjection cho PDF/hình vẽ (2048px + mảng content), hỗ trợ nhiều câu hỏi cùng lúc (\"1.A • 2.C\"), bỏ Demo Mock (Offline), làm mới giao diện Monochrome Graphite B&W cùng Adaptive App Icon mới và tab Test Lab.",
+  "releaseNotesEn": "Fixed OTA APK redirect allowlist (release-assets.githubusercontent.com), added Android 13-15 Restricted Settings 3-step guide and removed unused WorkManager/content-changed IPC, upgraded 1F 4s to Smart Hybrid with MediaProjection fallback and 2048px diagram/array-content support, added multi-question answers (\"1.A • 2.C\"), removed Demo Mock (Offline), redesigned UI in Monochrome Graphite B&W with custom Adaptive App Icon, and added Test Lab (Bugs 1-5) in preview.",
   "mandatory": false,
-  "publishedAt": "2026-12-11T12:16:30Z"
+  "publishedAt": "2026-12-11T15:26:54Z"
 }
