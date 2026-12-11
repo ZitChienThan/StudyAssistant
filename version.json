@@ -1,0 +1,11 @@
+{
+  "versionCode": 200,
+  "versionName": "2.0.0",
+  "tagName": "v2.0.0",
+  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.0/StudyAssistant-v2.0.0-release.apk",
+  "sha256": "73db8235af39fe771e08bec9b31796bf8aeaa0e7ec47d09ab4d1a3e28bc686ea",
+  "releaseNotesVi": "Cập nhật Study Assistant: Bổ sung tính năng Global Live Update tự động kiểm tra, tải APK xác thực SHA-256 và cài đè giữ nguyên API key & Lịch sử.",
+  "releaseNotesEn": "Added Global Live Update with automatic update checks, SHA-256 verified APK download, and seamless in-place upgrade preserving API keys & history.",
+  "mandatory": false,
+  "publishedAt": "2026-12-11T10:41:20Z"
+}
