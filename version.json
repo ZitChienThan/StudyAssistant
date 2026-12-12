@@ -1,11 +1,11 @@
 {
-  "versionCode": 204,
-  "versionName": "2.0.4",
-  "tagName": "v2.0.4",
-  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.4/StudyAssistant-v2.0.4-release.apk",
-  "sha256": "a21936eb769ffbbe1b9668de05e6043bd59fe95443cf6e9e127026d6b4522457",
-  "releaseNotesVi": "Cập nhật Study Assistant: Sửa lỗi giữ 1 ngón 4s (1F 4s) trên màn hình bật FLAG_SECURE không còn báo nhầm thông báo \"hãy dùng 1F 4s\", mở rộng đọc sâu Accessibility tree (WebView/DOM 48 tầng, hintText/stateDescription, hỗ trợ (A)/a)/Câu 1/30) để AI giải trực tiếp câu hỏi, và mặc định thinking_level=HIGH sau Fetch Models (kèm fallback HTTP 400).",
-  "releaseNotesEn": "Fixed 1-finger 4s (1F 4s) on FLAG_SECURE emitting the contradictory 2F banner instead of solving, expanded deep Accessibility tree extraction (depth 48, hintText/stateDescription, (A)/a)/Câu 1/30 formats) so AI solves the structured question directly, and defaulted thinking_level=HIGH after Fetch Models with automatic HTTP 400 retry fallback.",
+  "versionCode": 205,
+  "versionName": "2.0.5",
+  "tagName": "v2.0.5",
+  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.5/StudyAssistant-v2.0.5-release.apk",
+  "sha256": "ab84b916dfc5110f6455166553ec8b420cb1e6ec94608bf67272f1337af84642",
+  "releaseNotesVi": "Cập nhật Study Assistant: Sửa lỗi giữ 1 ngón 4s (1F 4s) trên app WebView bật FLAG_SECURE (Azota/K12Online) không đọc được câu hỏi bằng cách bật flagIncludeNotImportantViews, typeWindowContentChanged, refresh cây DOM WebView, khôi phục node hiển thị qua boundsInScreen và lọc chrome Azota; thêm test E2E trên Android Emulator API 35.",
+  "releaseNotesEn": "Fixed 1-finger 4s (1F 4s) failing to read questions inside FLAG_SECURE WebView exam apps (Azota/K12Online) by enabling flagIncludeNotImportantViews, typeWindowContentChanged, WebView node.refresh(), viewport boundsInScreen recovery for virtual nodes reporting isVisibleToUser=false, Azota chrome filtering, and verified via local Gradle unit/lint/APK builds + live Android Emulator E2E test.",
   "mandatory": false,
-  "publishedAt": "2026-12-12T00:20:52Z"
+  "publishedAt": "2026-12-12T03:15:05Z"
 }
