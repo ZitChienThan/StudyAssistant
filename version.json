@@ -1,11 +1,11 @@
 {
-  "versionCode": 205,
-  "versionName": "2.0.5",
-  "tagName": "v2.0.5",
-  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.5/StudyAssistant-v2.0.5-release.apk",
-  "sha256": "ab84b916dfc5110f6455166553ec8b420cb1e6ec94608bf67272f1337af84642",
-  "releaseNotesVi": "Cập nhật Study Assistant: Sửa lỗi giữ 1 ngón 4s (1F 4s) trên app WebView bật FLAG_SECURE (Azota/K12Online) không đọc được câu hỏi bằng cách bật flagIncludeNotImportantViews, typeWindowContentChanged, refresh cây DOM WebView, khôi phục node hiển thị qua boundsInScreen và lọc chrome Azota; thêm test E2E trên Android Emulator API 35.",
-  "releaseNotesEn": "Fixed 1-finger 4s (1F 4s) failing to read questions inside FLAG_SECURE WebView exam apps (Azota/K12Online) by enabling flagIncludeNotImportantViews, typeWindowContentChanged, WebView node.refresh(), viewport boundsInScreen recovery for virtual nodes reporting isVisibleToUser=false, Azota chrome filtering, and verified via local Gradle unit/lint/APK builds + live Android Emulator E2E test.",
+  "versionCode": 206,
+  "versionName": "2.0.6",
+  "tagName": "v2.0.6",
+  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.6/StudyAssistant-v2.0.6-release.apk",
+  "sha256": "ea1d65d8812f972cde4bf02a84aff3f8da85a746dc0441c4052fb2bf746cc696",
+  "releaseNotesVi": "Cập nhật Study Assistant: Khắc phục triệt để lỗi cuộn xuống Câu 3,4,5,6 vẫn hiện đáp án Câu 1,2 bằng cơ chế cắt lọc theo khung nhìn WebView/ScrollContainer (clipRect + hasBounds) và dùng 1 notification ID có thể ghi đè; tăng số lần chờ WebView nạp DOM lần đầu; nâng maxOutputTokens lên 8192 ở ThinkingLevel.HIGH và cập nhật prompt giải không giới hạn từ 1, 2 đến 3+ câu đầy đủ.",
+  "releaseNotesEn": "Fixed scrolled-past Q1/Q2 replaying when viewing Q3..Q7+ via viewport clipRect bounds filtering and replaceable notification ID, added multi-retry WebView AXTree warmup, and raised ThinkingLevel.HIGH output budget to 8192 with 3+ multi-question prompting across 1F/2F/3F.",
   "mandatory": false,
-  "publishedAt": "2026-12-12T03:15:05Z"
+  "publishedAt": "2026-12-12T06:58:33Z"
 }
