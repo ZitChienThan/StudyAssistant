@@ -1,11 +1,11 @@
 {
-  "versionCode": 203,
-  "versionName": "2.0.3",
-  "tagName": "v2.0.3",
-  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.3/StudyAssistant-v2.0.3-release.apk",
-  "sha256": "6048237fdbfa345dbeeb3bf42914072799f382891f4e693a7ef8b373fffb5270",
-  "releaseNotesVi": "Cập nhật Study Assistant: Tối ưu DNS IPv4-first + shared HTTP pool giúp Fetch Models nhanh ổn định, sửa lỗi treo \"Đang kiểm tra cập nhật\" (timeout nhanh + fallback api.github.com), và khóa nút Bắt đầu khi chưa cấu hình API Key hoặc model AI hỗ trợ Vision phù hợp.",
-  "releaseNotesEn": "Added shared IPv4-first OkHttp layer for fast/reliable Fetch Models, fixed hanging Live Update checks with fast timeout guards and api.github.com fallback, and added a Start button readiness guard blocking start without a valid API key and Vision-capable AI model.",
+  "versionCode": 204,
+  "versionName": "2.0.4",
+  "tagName": "v2.0.4",
+  "apkUrl": "https://github.com/ZitChienThan/StudyAssistant/releases/download/v2.0.4/StudyAssistant-v2.0.4-release.apk",
+  "sha256": "a21936eb769ffbbe1b9668de05e6043bd59fe95443cf6e9e127026d6b4522457",
+  "releaseNotesVi": "Cập nhật Study Assistant: Sửa lỗi giữ 1 ngón 4s (1F 4s) trên màn hình bật FLAG_SECURE không còn báo nhầm thông báo \"hãy dùng 1F 4s\", mở rộng đọc sâu Accessibility tree (WebView/DOM 48 tầng, hintText/stateDescription, hỗ trợ (A)/a)/Câu 1/30) để AI giải trực tiếp câu hỏi, và mặc định thinking_level=HIGH sau Fetch Models (kèm fallback HTTP 400).",
+  "releaseNotesEn": "Fixed 1-finger 4s (1F 4s) on FLAG_SECURE emitting the contradictory 2F banner instead of solving, expanded deep Accessibility tree extraction (depth 48, hintText/stateDescription, (A)/a)/Câu 1/30 formats) so AI solves the structured question directly, and defaulted thinking_level=HIGH after Fetch Models with automatic HTTP 400 retry fallback.",
   "mandatory": false,
-  "publishedAt": "2026-12-11T23:17:17Z"
+  "publishedAt": "2026-12-12T00:20:52Z"
 }
